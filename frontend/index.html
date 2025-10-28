@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Todo App</title>
+</head>
+<body>
+    <form action="POST" class="todo-form">
+        <label for="todo-form__title-label">عنوان</label>
+        <input type="text" class="todo-form__title-input" id="titleInput" required>
+        <label for="todo-form__description-label">توضیحات</label>
+        <input type="text" class="todo-form__description-input" id="descriptionInput">
+        <input type="button" value="ثبت" class="todo-form__submit-btn" id="submitBtn">
+    </form>
+
+    <ul id="todoList"></ul>
+
+    <script src="js/getAllTodos.js" type="module"></script>
+    <script src="js/createTodo.js" type="module"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>
